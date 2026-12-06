@@ -305,8 +305,8 @@
       "id": "lsn_76478536-3007-4c4f-a29a-6cec4d6fe922",
       "title": "SQL · 같은 재고의 변경과 권한을 구별해요",
       "repository": "jhs512/mq3-lesson-redesigned-engineer-sql-change",
-      "revision": "engineer-sql-change-7-spacing-20261103-todo-20261103",
-      "sha256": "159b62832747bcafd784161049868788054a03c7e295a28cc5af128cf3eb1090",
+      "revision": "engineer-sql-change-8",
+      "sha256": "1742d2aec4d009799668929b5e4817c44bede5d53330ccc9f5b8caaaf37d5337",
       "prerequisites": [
         "lsn_a142c683-a7ac-4a2b-bdd7-5bba73025d25"
       ],
@@ -518,8 +518,8 @@
       "id": "lsn_1e941ee4-b148-4803-98c0-6972c9861f3f",
       "title": "DB · 종속·저장·조회 로직의 역할을 읽어요",
       "repository": "jhs512/mq3-lesson-redesigned-engineer-db-storage",
-      "revision": "engineer-db-storage-6-spacing-20261103-todo-20261103",
-      "sha256": "d8e122fff27ccbc7bee63813af319333f4641a64e427ccc886e9c1ca8a6a8e2f",
+      "revision": "engineer-db-storage-7",
+      "sha256": "aa8c5ea3ac4d5e98da38804749a0db229eb09769e2d1c4e7ace34b1a981d1c79",
       "prerequisites": [
         "lsn_b49b7cce-7355-4126-8d1a-a5ecaf15ee0f"
       ],
@@ -527,7 +527,7 @@
       "review_enabled": false,
       "category": "database",
       "track": "basic",
-      "challenge_task": "stp_9d105c9e-0967-4781-9898-a32f4a72ac59"
+      "challenge_task": "stp_c294351e-bb02-4198-8c69-f2e4540ac324"
     },
     {
       "id": "lsn_016bf4f8-55ad-43fb-8a93-86dc24a2a6d8",
@@ -902,6 +902,18 @@
     }
   ],
   "change_history": [
+    {
+      "at": "2026-12-06T10:26:46Z",
+      "summary": "데이터베이스 설계·저장과 SQL 변경 2수업의 용어·판단·권한 문제 21개를 코드를 고쳐 실행하는 문제로 바꿨어요.",
+      "reason": "사용자 결정(이슈 #12, 2026-10-26·2026-12-06): 「전체적으로 객관식 다 빼」. 손 계산·용어·판단 문제도 학생이 직접 코드를 고쳐 실행하는 문제로 바꾸고, 시험 용어는 문제·출력·해설에 그대로 남겨요.",
+      "details": [
+        "데이터베이스 설계·저장 19문제: 함수 종속, 후보키의 최소성, 1NF·2NF·3NF 분해, BCNF·4NF·5NF 판단, 무손실 분해, 조인 종속을 작은 Python 모델로, 인덱스·실행 계획·뷰·함수·트리거·되돌리기는 실제 SQLite로 한 줄을 고쳐 확인해요.",
+        "마지막 도전은 주문 표의 부분 종속, product_id 선두 인덱스, 수량 변경 감사 트리거를 한 프로그램에서 고쳐요.",
+        "SQL 변경 2문제: GRANT·REVOKE는 SQLite가 실행하지 못해서 작은 Python 권한 모델로 필요한 권한만 주고 회수하고, 해설에서 PostgreSQL 문장(GRANT SELECT ON stocks TO reporter; 등)을 함께 보여 줘요.",
+        "시험 용어는 문제·출력·해설에 그대로 나와요. 채점은 실제 Python·SQLite 실행 결과로 하고, 다른 준비 값으로도 다시 실행해 결과를 적은 답은 통과하지 못해요.",
+        "본질이 바뀐 문제는 새 문제로 열려요. 이전 문제의 완료 기록은 이전 버전에 남아요."
+      ]
+    },
     {
       "at": "2026-12-06T10:12:23Z",
       "summary": "운영체제·네트워크·빌드와 배포 3수업의 손 계산·선택 문제 39개를 코드를 고쳐 실행하는 문제로 바꿨어요.",
